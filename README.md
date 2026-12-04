@@ -71,6 +71,8 @@ The installer is not code-signed yet, so Windows SmartScreen may warn: click *Mo
 
 Wiring, measurement details, attenuator calibration and Fluke logger: [docs/hardware-setup.md](docs/hardware-setup.md) · [docs/measurements.md](docs/measurements.md) · [docs/attenuator-calibration.md](docs/attenuator-calibration.md) · [docs/fluke.md](docs/fluke.md)
 
+Relay box (DIY hardware, German): [hardware/relaisbox](hardware/relaisbox/) — PCB (Gerber), BOM, drilling template, wiring. Not yet supported by the software.
+
 ## Data folder
 
 Program and user data are kept apart, so updates never overwrite settings, calibration or measurements.

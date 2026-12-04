@@ -31,3 +31,7 @@ desktop.ini
 .vscode/
 .idea/
 packaging/version_info.txt
+
+# Hardware: Stückliste (CSV) und Zeichnungen (PDF) gehören ins Repo
+!hardware/**/*.csv
+!hardware/**/*.pdf
