@@ -1,5 +1,5 @@
 Pos,Gruppe,Ref,Bauteil,Hersteller / Typ,Menge,Bezug,Bestell-Nr.,Hinweis
-1,Platine,PCB,"Leiterplatte 159,5×160 mm, 2 Lagen, 1,6 mm, 2 oz Cu, HASL","Eigenes Layout, Gerber Variante A",1,JLCPCB,Gerber-ZIP,"JLCPCB: 2 Lagen, 1,6 mm, Outer Copper 2 oz, HASL (Mindestmenge 5)"
+1,Platine,PCB,"Leiterplatte 159,5×160 mm, 2 Lagen, 1,6 mm, 1 oz Cu, HASL","Eigenes Layout, Gerber Variante A",1,JLCPCB,Gerber-ZIP,"JLCPCB: 2 Lagen, 1,6 mm, Outer Copper 1 oz, HASL (Mindestmenge 5)"
 2,Gehäuse,,"Alu-Gehäuse 220×165×51,5 mm, Nut für 160-mm-Platine",Hammond 1455T2201,1,Reichelt,1455T2201,"Front-/Rückplatte Alu, Gummifüße liegen bei"
 3,Relais,K1–K4,"Signalrelais 2 × UM, Goldkontakte, 12 V",Omron G6K-2P-Y DC12,5,Conrad,2593900-62,Spule gepolt: + auf das eckige Pad (Pin 1); Spulenseite zum ULN2803
 4,Relais,K5–K8,"Lastrelais 2 × UM, 8 A, 12 V",Finder 40.52.9.012.0000,4,Conrad,502868-62,K7/K8 optional – ohne sie Drahtbrücke COM→NC (fest 8 Ω)

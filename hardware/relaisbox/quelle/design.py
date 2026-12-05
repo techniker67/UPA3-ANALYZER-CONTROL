@@ -350,7 +350,7 @@ class Design:
         self.stext(26, 133, 'AUDIO-MASSE', 1.2)
         self.stext(60, 74, 'STEUERUNG', 1.2)
         self.stext(140.5, 153, 'LASTWEG', 1.4)
-        self.stext(140.5, 150.2, '2 oz Cu, Bahnen beidseitig', 0.8)
+        self.stext(140.5, 150.2, 'Lastbahnen beidseitig', 0.8)
         # Trennlinien der Bereiche
         self.sline([(42.8, 3), (42.8, 92)], 0.2)
         self.sline([(118.5, 3), (118.5, 150)], 0.2)

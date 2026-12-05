@@ -38,16 +38,17 @@ Messsignale laufen über Signalrelais mit Goldkontakten, die Last über Leistung
 
 ## Platine
 
-- 159,5 × 160 mm, 2 Lagen, 1,6 mm, **2 oz Kupfer**, HASL. Passt in die Nut des
+- 159,5 × 160 mm, 2 Lagen, 1,6 mm, 1 oz Kupfer, HASL. Passt in die Nut des
   Hammond 1455T2201.
 - Links Signalteil mit Audio-Masse (AGND), Mitte Steuerung (DGND), rechts Lastweg
-  ohne Massefläche, Lastbahnen 3 mm auf beiden Lagen.
+  ohne Massefläche, Lastbahnen 3 mm auf beiden Lagen (parallel: zusammen etwa 10 A bei
+  10 °C Erwärmung; die Finder-Relais begrenzen auf 8 A). 2 oz ist nicht nötig.
 - AGND und DGND sind auf der Platine **nicht** verbunden. AGND geht an genau einem
   Punkt ans Gehäuse (Bohrung MH1, Lötöse M3).
 - Geprüft (eigener Abgleich der Gerber-Daten): keine Unterbrechung, kein Kurzschluss,
   mindestens 0,5 mm Abstand zwischen Netzen.
 
-**JLCPCB:** Gerber-ZIP hochladen; Layers 2, Thickness 1.6 mm, **Outer Copper 2 oz**,
+**JLCPCB:** Gerber-ZIP hochladen; Layers 2, Thickness 1.6 mm, Outer Copper 1 oz,
 HASL. Bestückungsservice ist nicht nötig, alle Bauteile sind bedrahtet.
 
 ### GPIO-Zuordnung
