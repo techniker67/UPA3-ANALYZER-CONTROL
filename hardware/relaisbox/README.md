@@ -16,7 +16,7 @@ Last an/ab und Last 8 Ω/4 Ω, je Kanal.
 |---|---|
 | [`BOM.md`](BOM.md) · [`BOM.csv`](BOM.csv) | Stückliste mit Bestückungsnamen, Lieferanten, Bestellnummern |
 | [`gerber/`](gerber/) | Gerber-ZIP für die Leiterplattenfertigung (z. B. JLCPCB) |
-| [`zeichnungen/`](zeichnungen/) | Bohrschablone und Decal (A4, 1:1), Verdrahtungsplan, Gehäuse-Render, Kupferlagen |
+| [`zeichnungen/`](zeichnungen/) | Bestückungsplan, Bohrschablone und Decal (A4, 1:1), Verdrahtungsplan, Gehäuse-Render, Kupferlagen |
 | [`quelle/`](quelle/) | Python-Skripte, die Gerber-Dateien und Zeichnungen erzeugen |
 
 ## Funktion
@@ -70,6 +70,10 @@ K1, K3, K2, K4, 12-V-LED. Die LED-Vorwiderstände (4,7 kΩ) sitzen auf der Plati
 
 ## Vor dem Einlöten prüfen
 
+Bestückungsplan zum Ausdrucken (A4 quer, 1:1, Etappen farbig, mit Messung nach jeder Etappe):
+[`zeichnungen/Bestueckungsplan_Relaisbox_A4_1zu1.pdf`](zeichnungen/Bestueckungsplan_Relaisbox_A4_1zu1.pdf)
+
+
 - **G6K-Spule ist gepolt:** Spulenseite (größerer Pinabstand, 3,2 mm) zum ULN2803,
   **Plus-Pin auf das eckige Pad** (Pin 1). Bei 12 V zieht er etwa 8 mA.
 - **DevKitC-1, Leiste J3:** Die Platine hat zwei Lochreihen (25,4 / 22,86 mm Abstand
@@ -108,6 +112,7 @@ python run.py A write    # Gerber-ZIP, Vorschau, Kupferlagen (Variante A)
 python panels.py         # Bohrschablone (PNG), Gehäuse-Render
 python wiring.py         # Verdrahtungsplan
 python decal.py          # Decal
+python bestueckung.py    # Bestückungsplan
 ```
 
 `run.py` prüft vor dem Schreiben Kurzschlüsse, Unterbrechungen und Abstände und bricht
